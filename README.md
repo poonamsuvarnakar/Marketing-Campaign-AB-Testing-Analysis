@@ -85,7 +85,4 @@ python -m notebook
 Open `AB Testing (Marketing Campaigns).ipynb` and select **Run All**. Keep the cleaned CSV in the same directory as the notebook after completing the SQL steps.
 
 ## Author
-Poonam Suvarnakar | [GitHub](https://github.com/poonamsuvarnakar)
-
-## Acknowledgments
-If this project is based on a tutorial or third-party dataset, add the original creator, source link and applicable license here before publishing.
+Poonam Suvarnakar | https://www.linkedin.com/in/poonam-suvarnakar-870a343b8/
